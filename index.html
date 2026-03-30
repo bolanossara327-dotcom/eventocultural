@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+   <body style="background-color: beige;">
+    <header class="header">
+        <div class="menu container">
+            <input type="checkbox" id="menu"/>
+        <label for="menu">
+            <img src="logo.jpeg" height="200px" width="100%" class="menu-icono" alt=""/>
+        </label>
+        <nav class="navbar">
+            <ul class="nav-list" style="font-size: 20px; font-family: Arial, sans-serif; color: brown;">
+                <li><a href="#título">Inicio</a></li>
+                <li><a href="#titulo 2">Evento</a></li> 
+                <li><a href="#Contacto">Contacto</a></li>
+                
+            </ul>
+        </nav>
+    </header>
+
+        
+        <img src="Museo Colonial img 1.jpg" height="40%" width="100%"/>
+        
+        <div class="header-content container"></div>
+        </div>
+       
+    
+      
+     <!--Secciones de la página-->
+        <section id="Título">
+     <h1 id="título" style="font-size: 30px; font-family: Georgia, 'Times New Roman', Times, serif; color: brown;">¡EL MUSEO COLONIAL SE VISTE DE FOLCLOR!</h1>
+    <img src="museo colonial img 2.jpeg" height="60%" width="100%"/>
+     </section>
+    
+    <section id="titulo 2">
+    <h2 style="font-size: 25px; font-family: Georgia, 'Times New Roman', Times, serif; color: brown;">EVENTO DANCÍSTICO COLOMBIANO</h2>
+
+<p style="font-size: 20px; font-family: Arial, sans-serif;">El próximo domingo 29 de marzo del presente año se llevará a cabo el evento artístico: "Rupturas: El grito del tambor", una oportunidad única para disfrutar y conmemorar la resistencia africana en Colombia por medio de una presentación coreográfica; ofreciendo experiencias inolvidables acerca de la danza y emotividad en la música, el folclor y el movimiento.</p>
+<p style="font-size: 20px; font-family: Arial, sans-serif;">Al son de los tambores y demás instrumentos, el grupo "Oikal Dance Studio" dará una muestra del arte y la búsqueda del gozo y celebración tras la historia sobre la fuerza e identidad africana, ofreciendo el debido reconocimiento junto a un momento memorable para todo público.</p>
+</section>
+<section style="font-size: 20px; font-family: Arial, sans-serif; color: brown;"> 
+    <details>
+        <summary><b>Más información</b></summary>
+        <br>El evento se realizará en el Museo Colonial: Cra. 6 #9-77, Bogotá D.C</br>
+        <br>Hora: 2:00 p.m.</br>
+        <br>Entrada gratuita</br>
+    </details>
+</section>
+
+<form class="contact-form" action="processa_formulario.php" method="POST">
+        <h2>Contacto</h2>
+
+
+        <section id="Contacto">
+        <div class="form-group">
+            <label for="nome">Nombre:</label>
+            <input type="text" id="nome" name="nome" placeholder="Tu nombre" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" placeholder="tuemail@ejemplo.com" required>
+        </div>
+
+        <div class="form-group">
+            
+            <label for="número de teléfono">Teléfono:</label>
+            <textarea id="número de teléfono" name="número de teléfono" placeholder="Escribe tu número de teléfono..." required></textarea>
+        </div>
+
+        <button type="submit">Enviar</button>
+    </form>
+   </section>
+</body>
+</html>
